@@ -5,7 +5,6 @@ local cloneref = cloneref or clonereference or syn.clonereference or function(in
 local tp_module = loadstring(game:HttpGet("https://raw.githubusercontent.com/water5202/slapple-farm/refs/heads/main/tp_module.luau"))()
 local player = services.Players.LocalPlayer
 
-
 if game.GameId ~= 2380077519 then
     services.StarterGui:SetCore("SendNotification", {
         Title = "slapple-farm",
