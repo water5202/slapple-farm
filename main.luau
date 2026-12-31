@@ -1,4 +1,11 @@
 repeat task.wait() until game:IsLoaded()
+local services = setmetatable({}, {__index = function(self, service) return cloneref(game:GetService(service)) end})
+local on_tp = queue_on_teleport or syn.queue_on_teleport or queueonteleport or nil
+local cloneref = cloneref or clonereference or syn.clonereference or function(instance) return instance end
+local tp_module = loadstring(game:HttpGet("https://raw.githubusercontent.com/water5202/slapple-farm/refs/heads/main/tp_module.luau"))()
+local player = services.Players.LocalPlayer
+
+
 if game.GameId ~= 2380077519 then
     services.StarterGui:SetCore("SendNotification", {
         Title = "slapple-farm",
@@ -7,13 +14,6 @@ if game.GameId ~= 2380077519 then
     })
     return 
 end
-
-local on_tp = queue_on_teleport or syn.queue_on_teleport or queueonteleport or nil
-local cloneref = cloneref or clonereference or syn.clonereference or function(instance) return instance end
-local services = setmetatable({}, {__index = function(self, service) return cloneref(game:GetService(service)) end})
-local tp_module = loadstring(game:HttpGet("https://raw.githubusercontent.com/water5202/slapple-farm/refs/heads/main/tp_module.luau"))()
-local player = services.Players.LocalPlayer
-
 if on_tp then
     if player.Character and player.Character:FindFirstChild("HumanoidRootPart") and player.Character:FindFirstChild("isInArena") then -- yeah case specific WOW
         firetouchinterest(workspace:WaitForChild("Lobby", 10):WaitForChild("Teleport2", 10), player.Character.HumanoidRootPart, 0)
