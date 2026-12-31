@@ -35,4 +35,6 @@ else
             end
         end
     end
+    task.wait(10)
+    tp_module:Teleport(game.PlaceId)
 end
