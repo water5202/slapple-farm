@@ -23,7 +23,7 @@ if on_tp then
         ]])
     end
 else
-    if player.Character and player.Character:FindFirstChild("HumanoidRootPart") and player.Character:FindFirstChild("isInArena") then -- yeah case specific WOW
+    if player.Character and player.Character:FindFirstChild("HumanoidRootPart") and player.Character:FindFirstChild("isInArena") then
         firetouchinterest(workspace:WaitForChild("Lobby", 10):WaitForChild("Teleport2", 10), player.Character.HumanoidRootPart, 0)
         firetouchinterest(workspace:WaitForChild("Lobby", 10):WaitForChild("Teleport2", 10), player.Character.HumanoidRootPart, 1)
         repeat task.wait() until player.Character.isInArena.Value
