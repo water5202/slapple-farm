@@ -13,6 +13,7 @@ if game.GameId ~= 2380077519 then
     })
     return 
 end
+
 if on_tp then
     if player.Character and player.Character:FindFirstChild("HumanoidRootPart") and player.Character:FindFirstChild("isInArena") then -- yeah case specific WOW
         firetouchinterest(workspace:WaitForChild("Lobby", 10):WaitForChild("Teleport2", 10), player.Character.HumanoidRootPart, 0)
