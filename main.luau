@@ -17,10 +17,10 @@ end
 
 if on_tp then
     if player.Character and player.Character:FindFirstChild("HumanoidRootPart") and player.Character:FindFirstChild("isInArena") then -- yeah case specific WOW
-        firetouchinterest(workspace:WaitForChild("Lobby", 10):WaitForChild("Teleport2", 10), player.Character.HumanoidRootPart, 0)
-        firetouchinterest(workspace:WaitForChild("Lobby", 10):WaitForChild("Teleport2", 10), player.Character.HumanoidRootPart, 1)
+        firetouchinterest(workspace:WaitForChild("Lobby"):WaitForChild("Teleport2"), player.Character.HumanoidRootPart, 0)
+        firetouchinterest(workspace:WaitForChild("Lobby"):WaitForChild("Teleport2"), player.Character.HumanoidRootPart, 1)
         repeat task.wait() until player.Character.isInArena.Value
-        for i,v in workspace:WaitForChild("Arena", 10):WaitForChild("island5", 10):WaitForChild("Slapples", 10):GetChildren() do
+        for i,v in workspace:WaitForChild("Arena"):WaitForChild("island5"):WaitForChild("Slapples"):GetChildren() do
             if v:FindFirstChild("Glove") then
                 firetouchinterest(v.Glove, player.Character.HumanoidRootPart, 0)
                 firetouchinterest(v.Glove, player.Character.HumanoidRootPart, 1)
@@ -34,10 +34,10 @@ if on_tp then
     tp_module:Teleport(game.PlaceId)
 else
     if player.Character and player.Character:FindFirstChild("HumanoidRootPart") and player.Character:FindFirstChild("isInArena") then
-        firetouchinterest(workspace:WaitForChild("Lobby", 10):WaitForChild("Teleport2", 10), player.Character.HumanoidRootPart, 0)
-        firetouchinterest(workspace:WaitForChild("Lobby", 10):WaitForChild("Teleport2", 10), player.Character.HumanoidRootPart, 1)
+        firetouchinterest(workspace:WaitForChild("Lobby"):WaitForChild("Teleport2"), player.Character.HumanoidRootPart, 0)
+        firetouchinterest(workspace:WaitForChild("Lobby"):WaitForChild("Teleport2"), player.Character.HumanoidRootPart, 1)
         repeat task.wait() until player.Character.isInArena.Value
-        for i,v in workspace:WaitForChild("Arena", 10):WaitForChild("island5", 10):WaitForChild("Slapples", 10):GetChildren() do
+        for i,v in workspace:WaitForChild("Arena"):WaitForChild("island5", 10):WaitForChild("Slapples"):GetChildren() do
             if v:FindFirstChild("Glove") then
                 firetouchinterest(v.Glove, player.Character.HumanoidRootPart, 0)
                 firetouchinterest(v.Glove, player.Character.HumanoidRootPart, 1)
