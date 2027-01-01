@@ -37,7 +37,7 @@ else
         firetouchinterest(workspace:WaitForChild("Lobby"):WaitForChild("Teleport2"), player.Character.HumanoidRootPart, 0)
         firetouchinterest(workspace:WaitForChild("Lobby"):WaitForChild("Teleport2"), player.Character.HumanoidRootPart, 1)
         repeat task.wait() until player.Character.isInArena.Value
-        for i,v in workspace:WaitForChild("Arena"):WaitForChild("island5", 10):WaitForChild("Slapples"):GetChildren() do
+        for i,v in workspace:WaitForChild("Arena"):WaitForChild("island5"):WaitForChild("Slapples"):GetChildren() do
             if v:FindFirstChild("Glove") then
                 firetouchinterest(v.Glove, player.Character.HumanoidRootPart, 0)
                 firetouchinterest(v.Glove, player.Character.HumanoidRootPart, 1)
