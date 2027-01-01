@@ -30,7 +30,7 @@ if on_tp then
     on_tp([[
         loadstring(game:HttpGet("https://raw.githubusercontent.com/water5202/slapple-farm/refs/heads/main/main.luau"))()
     ]])
-    task.wait(7)
+    task.wait(math.random(5,7))
     tp_module:Teleport(game.PlaceId)
 else
     if player.Character and player.Character:FindFirstChild("HumanoidRootPart") and player.Character:FindFirstChild("isInArena") then
@@ -44,6 +44,6 @@ else
             end
         end
     end
-    task.wait(7)
+    task.wait(math.random(5,7))
     tp_module:Teleport(game.PlaceId)
 end
