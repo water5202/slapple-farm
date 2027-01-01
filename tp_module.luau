@@ -57,10 +57,10 @@ local function TPReturner(placeId)
 					S_T:TeleportToPlaceInstance(placeId, ID, game.Players.LocalPlayer)
 				end)
 				task.wait(4)
-				delfile("server-hop-temp.json")
 			end
 		end
 	end
+	delfile("server-hop-temp.json")
 end
 
 local module = {}
