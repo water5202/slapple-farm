@@ -3,8 +3,10 @@ local AllIDs = {}
 local foundAnything = ""
 local actualHour = os.date("!*t").hour
 local Deleted = false
-local S_T = game:GetService("TeleportService")
-local S_H = game:GetService("HttpService")
+local cloneref = cloneref or clonereference or syn.clonereference or function(instance) return instance end
+local services = setmetatable({}, {__index = function(self, service) return cloneref(game:GetService(service)) end})
+local S_T = services.TeleportService
+local S_H = services.HttpService
 
 local File = pcall(function()
 	AllIDs = S_H:JSONDecode(readfile("server-hop-temp.json"))
