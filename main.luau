@@ -1,8 +1,8 @@
 repeat task.wait() until game:IsLoaded()
 
-local services = setmetatable({}, {__index = function(self, service) return cloneref(game:GetService(service)) end})
 local on_tp = queue_on_teleport or syn.queue_on_teleport or queueonteleport
 local cloneref = cloneref or clonereference or syn.clonereference or function(instance) return instance end
+local services = setmetatable({}, {__index = function(self, service) return cloneref(game:GetService(service)) end})
 local tp_module = loadstring(game:HttpGet("https://raw.githubusercontent.com/water5202/slapple-farm/refs/heads/main/tp_module.luau"))()
 local player = services.Players.LocalPlayer
 
